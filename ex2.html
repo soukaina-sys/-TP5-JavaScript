@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+let x;
+let t=0;
+let y = Math.floor((Math.random() * 10) + 1);
+do {
+	x = parseFloat(prompt("Entrez le premier nombre :"));
+	t++;
+if (x < y) {
+  document.write("Plus petit");
+} else if (x > y) {
+  document.write("Plus grand");
+} else {
+	document.write("vous avez trouver le nombre");
+}
+} while (x !== y);
+document.write("Score :vous avez trouvez en " + t + " tentatives");
+</script>
+
+</body>
+</html> 
