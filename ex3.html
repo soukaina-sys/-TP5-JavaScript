@@ -1,0 +1,22 @@
+let QUESTIONS = [
+    ["Combien de joueurs y a-t-il dans une équipe sur le terrain ?", "11"],
+    ["Quelle est la capitale du Maroc?", "Rabat"],
+    ["Combien font 2+2?", "4"],
+    ["Quelle est la couleur du ciel?", "Bleu"],
+    ["Quelle est la capitale du Japon?", "Tokyo"]
+];
+function lancerQuiz() {
+    let score = 0;
+    for (let i = 0; i < QUESTIONS.length; i++) {
+        let question = QUESTIONS[i][0];
+        let reponse correcte = QUESTIONS[i][1]; 
+        let reponse utilisateur = prompt(question);
+        if (reponse utilisateur === reponse correcte) {
+            alert("Réponse juste");
+            score++; 
+        } else {
+            alert("Réponse fausse");
+        }
+    }
+    alert("Vous avez repondu correctement a " + score + " questions sur " + QUESTIONS.length);
+}
